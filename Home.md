@@ -1,0 +1,1 @@
+https://content.pivotal.io/blog/deploying-tomcat-7-using-the-standalone-framework ====>For deploying on tomcat7
